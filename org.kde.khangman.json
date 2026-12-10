@@ -30,8 +30,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/libkeduvocdocument-26.08.3.tar.xz",
-                    "sha256": "c31d072cec35ad2c32f35d6ce305639aa6616e06d2662631c2c0b9120d1b63d9",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/libkeduvocdocument-26.12.0.tar.xz",
+                    "sha256": "2aed58f3fbd0e9421041b957792cc7efc0aa3e686ed9dfd19ca59912d1db4423",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -47,8 +47,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/kdeedu-data-26.08.3.tar.xz",
-                    "sha256": "c93742be1812f0afd9c26d034d910ebf26e6382dca54cf55dacbb19fe7385075",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/kdeedu-data-26.12.0.tar.xz",
+                    "sha256": "f77b200f5fd11bcdfc56b8baa369cac38ab347a8fbdb929758731f47ef78ce79",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -64,8 +64,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/khangman-26.08.3.tar.xz",
-                    "sha256": "2523e94fbed2f23112e608103b8d565f3c185a45b25b692abcc9743320b5cbcf",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/khangman-26.12.0.tar.xz",
+                    "sha256": "36ca3937ee33e7cc6cbbd3456b5a150abb4c092f22bc4a993aebf6dd59708f94",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
